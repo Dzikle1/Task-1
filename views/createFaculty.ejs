@@ -1,0 +1,6 @@
+<h1>Нов Факултет</h1>
+<form method="POST" action="/faculties"><label>Име:</label><input name="name" required />
+<label>Адреса:</label><input name="address" />
+<label>Универзитет:</label><select name="university" required><% universities.forEach(u=>{ %>
+<option value="<%= u._id %>"><%= u.name %></option><% }) %></select>
+<button type="submit">Зачувај</button></form>

@@ -1,0 +1,8 @@
+<h1>Измени факултет</h1>
+<form method="POST" action="/faculties/<%= faculty._id %>"><label>Име:</label>
+<input name="name" value="<%= faculty.name %>" required />
+<label>Адреса:</label><input name="address" value="<%= faculty.address %>" />
+<label>Универзитет:</label><select name="university" required>
+<% universities.forEach(u=>{ %><option value="<%= u._id %>" <%= u._id.toString()===faculty.university.toString()?'selected':'' %>>
+<%= u.name %></option><% }) %></select>
+<button type="submit">Зачувај</button></form>

@@ -1,0 +1,5 @@
+<h1>Факултети</h1><a href="/faculties/create">+ Нов факултет</a>
+<table border="1" cellpadding="10"><tr><th>Име</th><th>Адреса</th><th>Универзитет</th><th>Акции</th></tr>
+<% faculties.forEach(f=>{ %><tr><td><%= f.name %></td><td><%= f.address %></td><td><%= f.university?.name %></td>
+<td><a href="/faculties/<%= f._id %>/edit">Измени</a>
+<form method="POST" action="/faculties/<%= f._id %>/delete" style="display:inline;"><button type="submit">Избриши</button></form></td></tr><% }) %></table>
